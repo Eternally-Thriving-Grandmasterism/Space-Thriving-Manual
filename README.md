@@ -1,3 +1,5 @@
+Licence note (December 7th, 2026): the LICENSE file is the only licence for this repository. Older mentions of the MIT License or AG-SML v1.0 in these files are out of date.
+
 **License Update — April 11 2026**  
 This project is now under the **Autonomicity Games Sovereign Mercy License (AG-SML) v1.0**.  
 Individuals may continue using it freely for personal, educational, research, and daily-living/professional assistance.  
